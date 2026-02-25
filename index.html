@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UrbanWave Fashion - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Hero Background */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1445205170230-053b83016050') no-repeat center center/cover;
+            height: 100vh;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(0,0,0,0.7);
+        }
+
+        header img {
+            width: 60px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ffff;
+        }
+
+        .hero-content {
+            text-align: center;
+            padding-top: 200px;
+        }
+
+        .hero-content h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+
+        .hero-content button {
+            padding: 12px 30px;
+            font-size: 18px;
+            background: #00bcd4;
+            border: none;
+            color: white;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero-content button:hover {
+            background: black;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+
+<header>
+    <div style="display:flex; align-items:center;">
+        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png">
+        <h1 style="margin-left:10px;">UrbanWave</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="clothing.html">Clothing</a>
+        <a href="shopping.html">Shopping</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="hero-content">
+    <h2>Upgrade Your Style</h2>
+    <p>Trendy • Modern • Affordable</p>
+    <button onclick="window.location.href='shopping.html'">Shop Now</button>
+</div>
+
+</div>
+
+<footer>
+    © 2026 UrbanWave Fashion | All Rights Reserved
+</footer>
+
+</body>
+</html>
